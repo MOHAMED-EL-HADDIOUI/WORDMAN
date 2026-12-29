@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="WORDMAN app icon">
+  <g transform="translate(0 0)">
+      <defs>
+        <radialGradient id="wm-sun" cx="50%" cy="50%" r="50%">
+          <stop offset="0" stop-color="#F2A900" stop-opacity="0.45"/>
+          <stop offset="1" stop-color="#F2A900" stop-opacity="0"/>
+        </radialGradient>
+        <linearGradient id="wm-tile" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#111827"/>
+          <stop offset="1" stop-color="#0A0D16"/>
+        </linearGradient>
+        <clipPath id="wm-clip"><rect width="256" height="256" rx="64.0"/></clipPath>
+      </defs>
+      <rect width="256" height="256" rx="64.0" fill="url(#wm-tile)"/>
+      <g clip-path="url(#wm-clip)">
+        <circle cx="202.667" cy="60.444" r="58.311" fill="url(#wm-sun)"/>
+        <circle cx="202.667" cy="60.444" r="18.489" fill="#F2A900"/>
+        <rect x="56.889" y="85.333" width="32.0" height="89.6" rx="7.111" fill="#1FB5C9"/>
+        <rect x="99.556" y="46.222" width="35.556" height="128.711" rx="7.111" fill="#F2A900"/>
+        <rect x="145.778" y="106.667" width="32.0" height="68.267" rx="7.111" fill="#A878FF"/>
+        <rect x="39.111" y="170.667" width="177.778" height="46.222" rx="10.667" fill="#F6F1E4"/>
+        <rect x="60.444" y="184.889" width="96.0" height="8.533" fill="#76726A"/>
+        <rect x="60.444" y="199.111" width="60.444" height="8.533" fill="#96928A"/>
+      </g>
+      <rect x="11.378" y="11.378" width="233.244" height="233.244" rx="54.044" fill="none" stroke="#1FB5C9" stroke-opacity="0.72" stroke-width="11.378"/>
+    </g>
+</svg>
